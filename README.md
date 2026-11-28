@@ -1,5 +1,7 @@
 # Hessian rank spectra of permanents
 
+This work is preserved in the [supporting research archive](https://github.com/4ndrxxs/formal-combinatorics/blob/main/archive/README.md#permanent-and-hessian-results).
+
 Which Hessian ranks occur for the permanent, across orders and at the specified small fixed orders?
 
 ## Theorem
